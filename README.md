@@ -17,7 +17,7 @@
 
 Abbottabad, Pakistan (PKT, UTC+5) · Open to remote full-time roles
 
-[Portfolio](https://waleedcodes.vercel.app/) · [Resume (PDF)](https://waleedcodes.vercel.app/Waleed_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/waleedcodes) · [YouTube](https://youtube.com/@waleedcodes) · [Email](mailto:waleed1515king@gmail.com)
+[Portfolio](https://waleedcodes.vercel.app/) · [Resume (PDF)](https://waleedcodes.vercel.app/Waleed_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/waleedcodes) · [YouTube](https://youtube.com/@waleedcodes) · [Email](mailto:waleedishfaq1515@gmail.com)
 
 ---
 
@@ -507,7 +507,7 @@ I am open to remote Full-Stack Software Engineer opportunities, collaborations a
 
 | | |
 |---|---|
-| Email | [waleed1515king@gmail.com](mailto:waleed1515king@gmail.com) |
+| Email | [waleed1515king@gmail.com](mailto:waleedishfaq1515@gmail.com) |
 | Portfolio | [waleedcodes.vercel.app](https://waleedcodes.vercel.app/) |
 | Resume | [Download PDF](https://waleedcodes.vercel.app/Waleed_Resume.pdf) |
 | Schedule a call | [waleedcodes.vercel.app/contact](https://waleedcodes.vercel.app/contact) |
