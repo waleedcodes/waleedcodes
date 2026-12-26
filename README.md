@@ -2,9 +2,9 @@
 
 # Waleed Ishfaq
 
-**Full-Stack Software Engineer** · TypeScript · React · Next.js · Node.js · AI Integrations
+**Full-Stack & AI Engineer** · TypeScript · Next.js · React · Node.js · PostgreSQL · OpenAI
 
-Abbottabad, Pakistan (PKT, UTC+5) · Open to remote full-time roles & contract work
+Abbottabad, Pakistan (PKT, UTC+5) · 4–6h daily overlap with CET & EST · Open to remote full-time roles
 
 [Portfolio](https://waleedcodes.vercel.app/) · [Resume (PDF)](https://waleedcodes.vercel.app/Waleed_Resume.pdf) · [Services](https://waleedcodes.vercel.app/services) · [LinkedIn](https://www.linkedin.com/in/waleedcodes) · [YouTube](https://youtube.com/@waleedcodes) · [Email](mailto:waleedishfaq1515@gmail.com)
 
@@ -12,11 +12,11 @@ Abbottabad, Pakistan (PKT, UTC+5) · Open to remote full-time roles & contract w
 
 <a href="https://wakatime.com/@b951d73e-41a0-4729-9738-e308642839a0"><img src="https://wakatime.com/badge/user/b951d73e-41a0-4729-9738-e308642839a0.svg" alt="WakaTime" /></a>
 <a href="https://user-badge.committers.top/pakistan_private/waleedcodes.svg"><img src="https://user-badge.committers.top/pakistan_private/waleedcodes.svg" alt="Committers rank" /></a>
-<img src="https://komarev.com/ghpvc/?username=waleedcodes&color=6366F1&style=flat&label=Views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=waleedcodes&color=bc7b6a&style=flat&label=Views" alt="Profile views" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:8B5CF6&height=3&width=100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b282d,50:bc7b6a,100:2b282d&height=3&width=100%" alt="" />
 
 <br/>
 
@@ -28,22 +28,23 @@ Abbottabad, Pakistan (PKT, UTC+5) · Open to remote full-time roles & contract w
 
 ## About
 
-I build full-stack web apps, developer tools, and AI features in the JavaScript/TypeScript ecosystem. Currently at **TechEves IT Solutions**, where I work across React/Next.js frontends, Node.js/Express APIs, auth, databases, and cloud deployments. Outside client work, I maintain open-source UI tools and publish project-based tutorials on YouTube.
+I build full-stack web apps, developer tools, and AI features in the JavaScript/TypeScript ecosystem. Currently at **TechEves IT Solutions**, where I work across React/Next.js frontends, Node.js/Express APIs, auth, databases, and cloud deployments. Outside client work, I build developer tools for AI-assisted coding (**ProofCode**, **DevDock MCP**), maintain **Elementra UI**, and publish full-stack tutorials on YouTube.
 
 | Field | Details |
 | --- | --- |
 | **Role** | Full-Stack Software Engineer, TechEves IT Solutions |
-| **Shipped** | 15+ production web applications · 109 projects in [portfolio catalog](https://waleedcodes.vercel.app/projects) |
-| **Open Source** | Elementra UI (50+ WCAG 2.1 AA components, MIT) · UnifyCSS · Commity |
-| **GitHub** | 30+ repositories · 250+ followers |
+| **Shipped** | 15+ production web applications across e-commerce, AI, and healthcare |
+| **Open Source** | ProofCode · DevDock MCP · Elementra UI (50+ WCAG 2.1 AA, MIT) · Commity · UnifyCSS |
+| **GitHub** | 30+ repositories · 430+ followers |
 | **YouTube** | 7.2K+ subscribers · 351K+ views · 213 videos |
-| **Availability** | Open to remote full-time roles and contract work |
-| **Time Zone** | UTC+5 (4–6 hours daily overlap with EST and CET) |
+| **Availability** | Open to remote full-time & contract roles (0-day notice period) |
+| **Time Zone** | UTC+5 (4–6 hours daily overlap with CET and EST) |
 
 ### What I focus on
 
 - Strict TypeScript across frontend and backend codebases
-- SSR and React Server Components with the Next.js App Router
+- SSR and React Server Components with the Next.js App Router (15/16)
+- Deterministic TypeScript AST analysis & Model Context Protocol (MCP) tooling for AI coding agents
 - Schema design and query tuning in PostgreSQL (Prisma) and MongoDB (Mongoose)
 - LLM integrations: streaming over SSE, structured JSON outputs, prompt guardrails, rate-limit backoff
 - Auth & access control (JWT, OAuth2, sessions, RBAC) and payment flows (Stripe, PayPal)
@@ -55,9 +56,11 @@ I build full-stack web apps, developer tools, and AI features in the JavaScript/
 
 | Project | Overview | Stack | Links |
 | --- | --- | --- | --- |
-| **Elementra UI** | Composable React component library with 50+ accessible primitives, strict TypeScript types, tree-shakeable bundles, and interactive docs (MIT licensed) | React, TypeScript, Tailwind CSS, Framer Motion, Storybook, Vite | [Demo](https://elementra-ui.vercel.app/) · [Source](https://github.com/waleedcodes/Elementra-Dev) · [Case study](https://waleedcodes.vercel.app/projects/elementra-ui-component-library) |
-| **Commity** | GitHub contribution tracking and developer leaderboard platform with automated contributor metrics and commit analytics | JavaScript, React | [Source](https://github.com/waleedcodes/Commity) · [Case study](https://waleedcodes.vercel.app/projects/commity) |
-| **UnifyCSS** | CSS framework focused on developer experience | CSS | Add repo link |
+| **ProofCode** | Deterministic verification layer for AI-generated code changes — catches contract drift, unawaited promises, state mutations, phantom imports, and weakened tests via TypeScript AST & dependency-graph analysis (MIT) | TypeScript, Node.js, VS Code API, AST Analysis, GitHub Actions | [Source](https://github.com/waleedcodes/proofcode) |
+| **DevDock MCP** | Local developer cockpit for emails, webhooks, server logs, and SQLite with a built-in MCP server so AI coding agents can query local runtime state directly | TypeScript, Node.js, SQLite, MCP | [Source](https://github.com/waleedcodes/DevDock) |
+| **Elementra UI** | Composable React component library with 50+ WCAG 2.1 AA accessible primitives, strict TypeScript types, tree-shakeable bundles, and interactive docs (MIT) | React, TypeScript, Tailwind CSS, Framer Motion, Storybook, Vite | [Demo](https://elementra-ui.vercel.app/) · [Source](https://github.com/waleedcodes/Elementra-Dev) · [Case study](https://waleedcodes.vercel.app/projects/elementra-ui-component-library) |
+| **Commity** | GitHub contribution tracking and developer leaderboard platform with automated contributor metrics and daily commit analytics | JavaScript, React, GitHub API | [Source](https://github.com/waleedcodes/Commity) · [Case study](https://waleedcodes.vercel.app/projects/commity) |
+| **UnifyCSS** | CSS framework focused on developer experience | CSS | [Org](https://github.com/unifycss-org) |
 
 ---
 
@@ -78,7 +81,7 @@ Full catalog with category, level, and tech filters: **[waleedcodes.vercel.app/p
 
 | Project | Summary | Stack | Links |
 | --- | --- | --- | --- |
-| **Full Stack Grocery Store** | Online grocery store with Strapi CMS inventory sync, persistent cart, and PayPal checkout (MERN variant uses Redux + Stripe) | Next.js, Strapi, Tailwind CSS, PayPal API | [Demo](https://full-stack-grocery-store.vercel.app/) · [Source](https://github.com/waleedcodes/Full-Stack-Grocery-Store-FrontEnd) · [Case study](https://waleedcodes.vercel.app/projects/full-stack-grocery-store) |
+| **OmniCart (Grocery Store)** | Full-stack e-commerce store with Stripe webhooks, Redux Toolkit, inventory sync, and admin dashboard (Next.js/Strapi + PayPal variant included) | React, Node.js, Express, MongoDB, Stripe, Next.js, Strapi | [Demo](https://full-stack-grocery-store.vercel.app/) · [Source](https://github.com/waleedcodes/Full-Stack-Grocery-Store-FrontEnd) · [Case study](https://waleedcodes.vercel.app/projects/full-stack-grocery-store) |
 | **My Coding Shirts Store** | Apparel store with headless CMS catalog, variant selection, inventory deduction, and PayPal checkout | Next.js 14, Strapi, PayPal, Tailwind CSS | [Demo](https://my-coding-shirts-store.vercel.app/) · [Source](https://github.com/waleedcodes/Coding-Shirts-FrontEnd) · [Case study](https://waleedcodes.vercel.app/projects/my-coding-shirts-store) |
 | **Next.js Ecommerce** | App Router storefront with dynamic routing, filtering, and persistent cart | Next.js, React, TypeScript | [Demo](https://nextjs-ecommerce-eta-wine.vercel.app/) · [Source](https://github.com/waleedcodes/Nextjs-Ecommerce) · [Case study](https://waleedcodes.vercel.app/projects/next-js-ecommerce-platform) |
 | **Next.js Wallet Shop** | Minimalist leather-goods store with product zoom, cart state, and mobile checkout | Next.js, React, TypeScript | [Demo](https://wallet-shop-website.vercel.app/) · [Source](https://github.com/waleedcodes/nextjs-wallet-shop-website) · [Case study](https://waleedcodes.vercel.app/projects/next-js-wallet-shop-website) |
@@ -141,11 +144,12 @@ Full catalog with category, level, and tech filters: **[waleedcodes.vercel.app/p
 - Implemented JWT/session auth, RBAC, Stripe/PayPal checkouts, and streaming OpenAI integrations.
 - Automated zero-downtime CI/CD deployments on Vercel and Render with 99.9% uptime.
 
-### Open Source Maintainer — Elementra UI
-*Jan 2023 – Present · MIT Licensed*
+### Open Source Maintainer & Creator — WaleedCodes (Independent)
+*Dec 2024 – Present · Remote*
 
-- Built and maintain 50+ WCAG 2.1 AA React components with strict TypeScript types, tree-shaking, and interactive docs.
-- Used internally across projects to reduce frontend assembly time by ~40%.
+- **ProofCode:** Built a VS Code / Open VSX extension and npm CLI using TypeScript AST analysis to catch silent regressions in AI-generated diffs.
+- **DevDock MCP:** Created a local dev cockpit (emails, webhooks, logs, SQLite) with a built-in MCP server for AI coding agents.
+- **Elementra UI:** Built and maintain 50+ WCAG 2.1 AA React components with strict TypeScript types, tree-shaking, and Storybook docs (MIT).
 
 ### Contract Full-Stack Engineer — Independent Clients
 *2021 – Present · Remote*
@@ -158,10 +162,10 @@ Full catalog with category, level, and tech filters: **[waleedcodes.vercel.app/p
 
 | Category | Technologies |
 | --- | --- |
-| **Frontend** | JavaScript (ES6+), TypeScript, React, Next.js (14/15 App Router), Tailwind CSS, Redux, Framer Motion, shadcn/ui, HTML5, CSS3, Bootstrap 5 |
+| **Frontend** | JavaScript (ES6+), TypeScript, React, Next.js (15/16 App Router), Tailwind CSS, Redux, Framer Motion, shadcn/ui, HTML5, CSS3, Bootstrap 5 |
 | **Backend & APIs** | Node.js, Express.js, REST APIs, JWT, OAuth2, Sessions, RBAC |
 | **Databases & CMS** | PostgreSQL, Prisma ORM, MongoDB, Mongoose, SQL, Supabase, Firebase, Strapi, Sanity |
-| **AI** | OpenAI API, LangChain, Google Gemini, Python (fundamentals) |
+| **AI & DevTools** | OpenAI API, LangChain, Google Gemini, Model Context Protocol (MCP), TypeScript AST Analysis, VS Code Extension API, Python |
 | **DevOps & Tools** | Git, GitHub, Docker, Vercel, Render, Postman, Figma, VS Code, Linear, Jira |
 | **Payments** | Stripe, PayPal |
 
@@ -240,7 +244,7 @@ On **[WaleedCodes](https://youtube.com/@waleedcodes)** (active since Feb 2022) I
 
 <div align="center">
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=waleedcodes&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=6366F1" alt="GitHub Streak Stats" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=waleedcodes&theme=dark&hide_border=true&background=2b282d&ring=bc7b6a&fire=bc7b6a&currStreakLabel=d69888&sideLabels=c8bec0&dates=a39598" alt="GitHub Streak Stats" />
 
 </div>
 
